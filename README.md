@@ -1,4 +1,4 @@
-# HEICON
+# HEIC-Conv
 
 ## What does it do ?
 
